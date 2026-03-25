@@ -14,7 +14,7 @@ To enumerate and explore boot/OS logs I could use the USB-to-serial adapter— h
 		- then click `scan for devices using driver above`
 		- and it brings up the analyser  
 
-![Screenshot](images/Pasted%20image%2020250902105212.png)  
+![Screenshot|337](images/Pasted%20image%2020250902105212.png)  
 
 set up `PulseView`:
 - set sample size to: `100M` samples
@@ -29,7 +29,7 @@ Capture:
 		- baud rate is 1 over that number, it tells me what that is in kilohertz, eg 111 kHz equals 111,000 baud rate
 	- or google standard baud rates and try it out  
 
-![Screenshot](images/Pasted%20image%2020250902105848.png)
+![Screenshot|357](images/Pasted%20image%2020250902105848.png)
 
 - start bit (always 1 low pulse/symbol) and stop bits (always a high pusle/symbol)
 - parity bit (rarely used); to perform bitwise maths on data being sent; either odd or even (catches single-bit errors only)
