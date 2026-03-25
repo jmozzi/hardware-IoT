@@ -20,6 +20,7 @@ There is:
 ### Entropy
 `binwalk -E <binary>` 
 gives clues to encrypted/compressed areas:  
+
 ![Screenshot](images/Pasted%20image%2020250916112119.png)
 
 - the more random it is, the closer the entropy is going to be to `1`
@@ -32,9 +33,11 @@ In the graph I can see the different sections of the firmware:
 - so `binwalk` did not pick up those 2 last sections, but my enumeration caught it
 ### Extract `squashfs` file system
 `binwalk -e <binary>`   
+
 ![Screenshot](images/Pasted%20image%2020250916112221.png)  
 *note: it didn't extract U-boot*
 the next two is the kernel (`10400` is uncompressed)
 - `file 10400` results in `data` aka binary file
-- `strings -n 12 10400 | head` to show top 10 strings, confirms it's the kernel  
+- `strings -n 12 10400 | head` to show top 10 strings, confirms it's the kernel 
+ 
 ![Screenshot](images/Pasted%20image%2020250916112318.png)

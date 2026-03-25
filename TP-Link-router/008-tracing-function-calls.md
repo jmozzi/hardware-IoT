@@ -15,22 +15,24 @@ formatting but we see the SSID being set
 - open `libcmm.o` in Ghidra
 - `search for strings` this time, `all blocks`, it'll find all the strings above the minimum length (set to 5)
 ![Screenshot](images/Pasted%20image%2020251002202506.png)
-- lots of results:
+- lots of results:  
 ![Screenshot](images/Pasted%20image%2020251002202607.png)
 ## Narrow down the results
 - narrow it down to exact string we're after: `iwpriv %s set SSID=%s` (see further up when we did strings command)
 - use this to `filter` on the above result
 ![Screenshot](images/Pasted%20image%2020251002202731.png)
 - double click and Ghidra will jump to that location
-- brings us to where we have that data location
+- brings us to where we have that data location  
 ![Screenshot](images/Pasted%20image%2020251002202830.png)
 ## Follow reference to other functions
 - see on the right the `XREF` which is a reference to other functions
 - unfortunately, all functions have lost their names in the compilation process
-- double click on those functions to take a look
-![Screenshot](images/Pasted%20image%2020251002203021.png)
-- scroll further down
-![Screenshot](images/Pasted%20image%2020251002203046.png)
+- double click on those functions to take a look  
+
+![Screenshot](images/Pasted%20image%2020251002203021.png)  
+- scroll further down  
+
+![Screenshot](images/Pasted%20image%2020251002203046.png)  
 Line 73: from previously reversing the `util_execSystem` function we know that the formatting is like this (see [[007-util_execSystem-command injection]]):
 - the first parameter is the **command name ID** that we're printing
 - next is that string that is going to be formatted into the actual command
@@ -41,8 +43,9 @@ Line 73: from previously reversing the `util_execSystem` function we know that t
 Line 72: we see this other function and it 's being passed 2 parameters, our `SSID` and `param_5`:
 - the guess is that this is actually the **unsanitized** SSID
 - rename `param_5` to `unsan_ssid`
-- click on that function: this is the **sanitisation function**
-![Screenshot](images/Pasted%20image%2020251002203840.png)
+- click on that function: this is the **sanitisation function**  
+
+![Screenshot](images/Pasted%20image%2020251002203840.png)  
 How this works:
 - `for` loop, loops over the characters in the `SSID` string,
 - it checks if ther eis a character with a *single quotation* (line 14)
@@ -52,13 +55,13 @@ How this works:
 	- to the left and right of it puts the `0x27` which is a single quotation mark
 looks like proper implementation of escaping
 ## HINT
-If I don't want to trigger logs via the web interface, I can go to the entry point in Ghidra for `libcmm.so` and search for `util_execSystem`, and click on it to jump to the location. Scroll down to entry point of the function.
+If I don't want to trigger logs via the web interface, I can go to the entry point in Ghidra for `libcmm.so` and search for `util_execSystem`, and click on it to jump to the location. Scroll down to entry point of the function.  
 
-![Screenshot](images/Pasted%20image%2020251002204631.png)
+![Screenshot](images/Pasted%20image%2020251002204631.png)  
 
 I see all those other functions, aka 510 external references `XREF`
-Click on `more` and there is the whole list.
-![Screenshot](images/Pasted%20image%2020251002204718.png)
+Click on `more` and there is the whole list.  
+![Screenshot](images/Pasted%20image%2020251002204718.png)  
 
 Check whether they call the `util_execcSystem`.
 See whether it passes anything that could be a user input.

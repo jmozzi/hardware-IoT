@@ -16,7 +16,6 @@ Reversing will focus on `/lib`. Use the list of function names from live enumera
 
 - if files are encrypted: in `/lib` try find decrypt functions for those `xml` files `strings -f * | grep ".xml"`
 	- *looks like `libcmm.so` is calling `/etc/default_config.xml` and `/etc/reduced_data_model.xml`, probably  contains  the decrypt function*
-
 ![Screenshot](images/Pasted%20image%2020250917111735.png)  
 
  *NEXT STEP:* reverse engineer that decrypt function 
