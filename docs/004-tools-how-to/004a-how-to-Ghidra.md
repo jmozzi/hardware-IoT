@@ -58,8 +58,8 @@ Read it with `hexdump`: `hd busybox | head`
     These are all classic MIPS32 instructions.
     
 - **Stack usage**
-    - `sw ra, local_4(sp)` saves the return address — standard MIPS function prologue.
-    - Locals accessed via `local_xx(sp)` offsets — Ghidra is showing the stack frame layout.
+    - `sw ra, local_4(sp)` saves the return address, this is standard MIPS function prologue.
+    - Locals accessed via `local_xx(sp)` offsets; Ghidra is showing the stack frame layout.
 # Set up Ghidra
 ## Start new project
 `file > new project > non-shared project > `
