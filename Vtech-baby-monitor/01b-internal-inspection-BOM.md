@@ -3,19 +3,19 @@ Photographs of the devices' PCB boards:
 
 ## Parent Unit:
 Full view:
-![[parent_unit.png|317]]
+![Screenshot](images/parent_unit.png)
 
 CPU (A) & Flash (B) on parent unit:
-![[parent_unit_chips1.png|317]]
+![Screenshot](images/parent_unit_chips1.png)
 
 UART connectors (`Tx`, `GND`, `Rx`) on parent unit:
-![[Pasted image 20260320100716.png]]
+![Screenshot](images/Pasted%20image%2020260320100716.png)
 ## Baby Unit:
 Full view:
-![[baby_unit.png|318]]
+![Screenshot](images/baby_unit.png)
 
 CPU (A) and Flash(B) on baby unit:
-![[baby_unit_chips1.png|315]]
+![Screenshot](images/baby_unit_chips1.png)
 ## Bill of materials (BOM)
 BOM table for parent unit:
 
@@ -52,7 +52,7 @@ COM2 GND, COM5 TX, COM6 USBDP (USB data +), COM7 USBDM (USB data -), COM4 RX, CO
 ```
 See [[03a-UART -live-enum]] on how I connect a UART-to-serial adapter to these UART test points to enumerate the boot sequence.
 - **+6 V** is a **power rail**; remember not to tie to a 3.3 V USB–TTL adapter.  
-![[UART.png|238]]
+![Screenshot](images/UART.png)
 
 > Boot/menu strings reference **ATE**, **Debug info**, **LCD**  **menu interface**, not POSIX shell. 
 > Candidate for **fuzzing** (odd inputs, long strings) 

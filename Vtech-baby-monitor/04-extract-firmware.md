@@ -19,7 +19,7 @@ GND
 # Problem solving via trial and error:
 **Problem:** When I hooked up the ROM reader to the flash chip and inserted it into my computer, I couldn't get the USB passthrough to work:
 
-![[Pasted image 20260317145057.png]]
+![Screenshot](images/Pasted%20image%2020260317145057.png)
 
 **So, I tried various scenarios:**
 connect ROM programmer by itself 
