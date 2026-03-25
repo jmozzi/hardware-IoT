@@ -172,6 +172,7 @@ That is **very useful for SDR analysis**.
 because I forgot to plug in the baby unit, the firmware shut down the radio and I got no results when trying to press `y`.
 
 ![Screenshot](images/Pasted%20image%2020260316154740.png)
+
 `preamble error` might mean:
 The device uses a **packet-based digital RF protocol**.
 cause `y` or `d` or `l` might trigger code that touches the RF subsystem; and somehow the connection between baby and parent unit didn't connect right
@@ -282,7 +283,7 @@ started screen
 baby unit not plugged in
 attach cables to uart pads
 turn on parent unit
-spam with dddd
+spam with `dddd`
 ![Screenshot](images/Pasted%20image%2020260317094431.png)
 
 - means the firmware is **continuously measuring audio level from the baby unit** and printing the result.

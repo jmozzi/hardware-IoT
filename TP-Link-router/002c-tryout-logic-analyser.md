@@ -2,9 +2,9 @@
 # UART capture with logic analyser
 To enumerate and explore boot/OS logs I could use the USB-to-serial adapter— here I am just trying out the logic analyser to get used to it.
 ## Connect and capture transmission with logic analyser
-![[Pasted image 20250902105304.png]]
-- black lead into `GND`, another lead into `CH0` on analyser
-![[Pasted image 20250902105212.png]]  
+- black lead into `GND`, another lead into `CH0` on analyser  
+![Screenshot](images/Pasted%20image%2020250902105304.png)
+
 - attached `CH0` to `Tx` and `GND` to`GND` pins of UART interface to capture transmission during boot up:
 - plugged in USB to logic analyser into computer
 	- ensured USB pass-through from host to Kali VM (see [[001d-USB-passthrough]])
@@ -12,7 +12,8 @@ To enumerate and explore boot/OS logs I could use the USB-to-serial adapter— h
 	- choose interfaces
 		- select `USB`
 		- then click `scan for devices using driver above`
-		- and it brings up the analyser
+		- and it brings up the analyser  
+![Screenshot](images/Pasted%20image%2020250902105212.png)  
 
 set up `PulseView`:
 - set sample size to: `100M` samples
@@ -25,7 +26,8 @@ Capture:
 - I measured the baud rate:
 	- used marker tool and measured smallest symbol/smallest transmission bit (microseconds)
 		- baud rate is 1 over that number, it tells me what that is in kilohertz, eg 111 kHz equals 111,000 baud rate
-	- or google standard baud rates and try it out
-![[Pasted image 20250902105848.png]]
+	- or google standard baud rates and try it out  
+![Screenshot](images/Pasted%20image%2020250902105848.png)
+
 - start bit (always 1 low pulse/symbol) and stop bits (always a high pusle/symbol)
 - parity bit (rarely used); to perform bitwise maths on data being sent; either odd or even (catches single-bit errors only)

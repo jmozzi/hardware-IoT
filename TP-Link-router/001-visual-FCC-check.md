@@ -16,8 +16,8 @@
 	- `A`: RAM - `ESMT M13S256161A`
 	- `B`: CPU - `MEDIATEK MT7628NN`
 	- `C`: ROM - `cFeon QH32B-104HIP`
-- and a UART debug interface (D)
-![[Pasted image 20250902095520.png]]
+- and a UART debug interface (D)  
+![Screenshot](images/Pasted%20image%2020250902095520.png)
 
 
 

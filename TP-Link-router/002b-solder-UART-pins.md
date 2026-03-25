@@ -3,5 +3,6 @@ I soldered header pins onto through holes of UART interface in order to connect 
 - **troubleshooting**: 
 	- I had difficulties to make the solder stick due to oxidisation on the soldering iron tip.
 	- Tinning the tip didn't seem to work, and after some research I found **tip tinner** for my soldering iron which solved the issue.
-	- Checked pins again with `DMM` and all is working fine :)
-![[Pasted image 20250902101402.png]]     ![[Pasted image 20250921075539.png]]
+	- Checked pins again with `DMM` and all is working fine :)  
+
+![Screenshot](images/Pasted%20image%2020250902101402.png) ![Screenshot](images/Pasted%20image%2020250921075539.png)
