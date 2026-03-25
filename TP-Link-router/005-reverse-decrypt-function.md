@@ -6,10 +6,10 @@
 - I import the Shared Object File that I want to check: `file > import file > squashfs-root/lib/libcmm.so `
 - to analyze double click on imported shared object file to open; click `analyze`
 - to search for decrypt function: `search > program text` enter '`decrypt`' and tick functions, labels, comments, click `search all`
-  ![[Pasted image 20250917112237.png]]
+  ![Screenshot](images/Pasted%20image%2020250917112237.png)
 - look through these until figuring out it's `dm_decryptFile`
 - double click and it'll take me back to the listing to the respective spot
-![[Pasted image 20250917112313.png]]
+![Screenshot](images/Pasted%20image%2020250917112313.png)
 ## Figure out encryption method
 How is this encryption working? 
 -> Check print functions and error messages and it confirms it's `DES` encryption
@@ -25,5 +25,5 @@ Google DES encryption key length:
 
 *Next step*: use the key to decrypt the `xml` files
 
-![[Pasted image 20250917145152.png]]
+![Screenshot](images/Pasted%20image%2020250917145152.png)
 

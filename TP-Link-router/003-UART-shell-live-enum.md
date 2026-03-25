@@ -144,8 +144,9 @@ Scroll further down
 scroll further down
 - starting pid 29, ... `/etc/init.d/rcS`
 	- initialistation script, that sets up other things on the kernel -> investigate further
-	- could also possibly modify to call a backdoor etc ?
+	- could also possibly modify to call a backdoor etc ?  
 ![Screenshot](images/Pasted%20image%2020250905111206.png)
+
 then there's this:
 - `/etc/reduced_data_model.xml`
 - that looks like some sort of config file --> investigate further, main config?  
@@ -179,11 +180,12 @@ After checking out the boot section, I start enumerating the OS (Linux):
 ![Screenshot](images/Pasted%20image%2020250905112936.png)
 - checked `busybox` to get into its help screen (version: `1.19.2`)
 	- not many binaries there (eg `netcat` is missing), but we have `tftp`  
+
 ![Screenshot](images/Pasted%20image%2020250905113008.png)
 ### Bring interesting files for analysis from router to VM via `tftp`
 Kali has built-in `tftp` server called `atftpd`
 - check its config to see *source/destination folder*: `nano /etc/default/atftpd`
-- folder we need to use is `/srv/tftp`
+- folder we need to use is `/srv/tftp`  
 ![Screenshot](images/Pasted%20image%2020250910125738.png)
 - check out help page to see flags for `tftp` usage:  
 ![Screenshot](images/Pasted%20image%2020250910125817.png)
@@ -194,6 +196,7 @@ Go to UART shell:
 	- later: analyse and revere engineer it
 - `sudo -l /sbin/init -p 192.168.0.100` (or go into `sbin` folder and do: `sudo tftp -l init -p 192.168.0.100`)
 	- that's `-l `for local file, `-p` for put, `-g` would be get file and `-r `for remote file  
+
 ![Screenshot](images/Pasted%20image%2020250910130444.png)
 - and if we check back in our Kali in `/srv/tftp` folder, we see it downloaded `init`
 - do `file init` to get info on the file (eg it's `LSB executable`, MIPS, etc)  
@@ -242,12 +245,13 @@ cd into `/var` and use grep recursively to look through everything from current 
 #### look at `var/tmp/dropbear`
 cd into it and `ls` and cat the `dropbearpwd` file to reveal the password (same as when we grepped for it above)  
 ![Screenshot](images/Pasted%20image%2020250911095359.png)
-the host keys are not for access
-they are for identifying this router, no use for us  
+
+the host keys are not for access, they are for identifying this router, no use for us  
 ![Screenshot](images/Pasted%20image%2020250911095437.png)
 ### `grep` for `admin`
 - `/var/tmp/_tools/busybox-mipsel grep -r 'admin' .`  
 ![Screenshot](images/Pasted%20image%2020250911095210.png)
+
 great finding, not sure why the admin passwd is copied into the var folder
 - `$1` means its Unix  MD5 hash, copy it all the way including hash and add it to our hash folder on VM
 #### look at the `passwd` file
@@ -269,6 +273,7 @@ grep for maybe `.com`
 we see some `.xml` files, so tells us we're using xml for config files
 -> check those files see [[#Check out the config/xml files]]  
 ![Screenshot](images/Pasted%20image%2020250911100138.png)
+
 this is not too interesting, but sometimes you can find some interesting subdomains etc
 ### Find config files
 - try find those config files, search for `.config` or `.xml` files etc
@@ -277,8 +282,8 @@ this is not too interesting, but sometimes you can find some interesting subdoma
 
 `/var/tmp/_tools/busybox-mipsel find -name '*.conf'`  
 ![Screenshot](images/Pasted%20image%2020250911100753.png)
-also search for `.txt`
-nothing
+
+also search for `.txt` - nothing
 
 looked manually into `upnpd`:  
 ![Screenshot](images/Pasted%20image%2020250911102357.png)
@@ -321,6 +326,7 @@ so, mode is `-m 500`
 `hashcat -m 500 -a 0 admin.hash /usr/share/rockyou.txt `
 password is `1234`  
 ![Screenshot](images/Pasted%20image%2020250911125313.png)
+
 NOTE: didn't work at first, because I didn't copy the `/` at the end of the password ;)
 ## Dropbear hash
 this hash looks like a straight MD5 hash, so that's mode `0`
@@ -349,6 +355,7 @@ might not be able to crack it because:
 - `./busybox-mipsel netstat -h`
 - `./busybox-mipsel netstat -aep`  
 ![Screenshot](images/Pasted%20image%2020250915102830.png)
+
 ![Screenshot](images/Pasted%20image%2020250915102851.png)
 # Prompting console messages
 - when looking at "unprompted" console log messages, (remember while in UART shell, it keeps popping up) this one repeated: 

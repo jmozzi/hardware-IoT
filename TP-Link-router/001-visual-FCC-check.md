@@ -17,6 +17,7 @@
 	- `B`: CPU - `MEDIATEK MT7628NN`
 	- `C`: ROM - `cFeon QH32B-104HIP`
 - and a UART debug interface (D)  
+
 ![Screenshot](images/Pasted%20image%2020250902095520.png)
 
 
