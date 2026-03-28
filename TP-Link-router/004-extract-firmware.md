@@ -4,7 +4,7 @@
 Firmware can also be downloaded from the vendor; but I wanted to extract it by reading the ROM chip with a ROM programmer.
 # Check datasheet of ROM chip
 I checked the ROM chip's datasheet to get the pinout, voltage range and pin options (eg 8 pins, `SOP`)  
-![Screenshot|304](images/Pasted%20image%2020250915103455.png)  
+![Screenshot](images/Pasted%20image%2020250915103455.png)  
 and explanations:  
 ![Screenshot](images/Pasted%20image%2020250915103517.png)
 

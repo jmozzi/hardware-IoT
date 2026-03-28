@@ -10,4 +10,4 @@ https://www.youtube.com/watch?v=HE12-x7E7lc
 	- means up to 1008 devices can be connected to teh same two  lines and be able to communciate
 	- why? due to 10-bit addressing (1024 possible addresses; but not every address is usable; 16 are reserved = 1008)
 - start/stop signal to stop controllers/peripherals talkingover each other
-![[Pasted image 20250922115621.png]]
+![Screenshot](../images/Pasted%20image%2020250922115621.png)

@@ -4,10 +4,10 @@ This repo contains my notes on everything I have learnt so far in regards to emb
 
 I have completed the TCM hardware hacking course by Andrew Bellini (https://academy.tcm-sec.com/p/beginner-s-guide-to-iot-and-hardware-hacking), and the associated practical TP-Link router project. The `docs/` folder and TP-Link router project are based on the course work. 
 
-I then found a Vtech baby monitor and applied what I learnt. I also created reusable methodology notes and documented background info such as electrical engineering basics, tools, and how-tos.
+I then found a Vtech baby monitor and applied what I learnt. 
 
 The structure below comprises of a `docs/` section with how-tos and deep-dive topics that I can add to the more I learn. Followed by project folders where I apply what I learn while referencing back to the `docs/` sections.
-My study notes on `digital electronics` are in the repo of the same name.
+My study notes on `digital electronics` are in the repo of the same name https://github.com/jmozzi/digital-electronics.
 
 Disclaimer: *Personal learning repo — not vendor research or coordinated disclosure for these devices unless explicitly stated in a given note.*
 ## Design goals
@@ -33,7 +33,7 @@ Disclaimer: *Personal learning repo — not vendor research or coordinated discl
 - Internal and external **device inspection**, and **OSINT** (data sheets, FCC check).
 - Mapping **BOM** and discovering hardware **interfaces** (UART, SPI flash).
 - Onboard testing with multimeter to confirm pinouts, ground pins and input voltage. 
-- **UART** for both a **full Linux console** and a **closed test menu**: same wires, different semantics.
+- **UART** enumeration for both a **full Linux console** and a **closed test menu**: same wires, different semantics.
 - **Firmware acquisition**: vendor images vs **in-circuit SPI read**.
 - **binwalk / strings** on dumps; **Ghidra** on MIPS shared objects for decrypt and command-wrapper analysis.
 - Writing notes so **methodology → docs/ → lab notes** stay linked as the repo grows.

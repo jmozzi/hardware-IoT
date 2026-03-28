@@ -2,6 +2,7 @@
 .DS_Store
 Thumbs.db
 docs/001-connectors-interfaces-buses/000-summary.md
+docs/001-connectors-interfaces-buses/004-JTAG-interface.md
 docs/001-connectors-interfaces-buses/006-SPMI-bus.md
 docs/001-connectors-interfaces-buses/007-CAN-bus.md
 docs/001-connectors-interfaces-buses/008-usb-c-connector.md

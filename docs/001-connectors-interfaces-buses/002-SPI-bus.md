@@ -28,5 +28,5 @@
 	>  `CS` pin tells individual devices who has to listen to what
 
 	- so, might need a few different `CS` pins on the microprocessor, but can use the same `DO` pin for various peripherals
-- ![[Pasted image 20250922112144.png]]
+- ![Screenshot](../images/Pasted%20image%2020250922112144.png)
 - picture from THM AOC24

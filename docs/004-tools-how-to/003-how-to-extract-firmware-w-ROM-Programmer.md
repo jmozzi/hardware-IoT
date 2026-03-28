@@ -22,7 +22,7 @@ NOTE: Check voltage, why?
 - orient red strip to top left, matching ROM alignment (in this test case)
 - SOP8 or SOIC8 are generally the same layout than flash ROM, so the clip aligns
 
-![[Pasted image 20250913101654.png]]
+![Screenshot](../images/Pasted%20image%2020250913101654.png)
 - plug in flash programmer into USB, ensure USB passthrough to VM [[001d-USB-passthrough]]
 - do NOT power on router (it'll get power if needed via `VCC`)
 **NOTE:** I find those clips pretty tricky to get onto the ROM properly
@@ -37,7 +37,7 @@ The open-source software to interface with this flash programmer is: `FlashROM`
 - and `-d <chipname>`
 	- flashrom can usually identify these without us needing to specify
 - `-r` to read flash and save to file (and I provide the desired output filename)
-![[Pasted image 20250913102340.png]]
+![Screenshot](../images/Pasted%20image%2020250913102340.png)
 *Command*: 
 ```zsh
 flashrom -p ch341a_spi -r tp_link_wr841n_extracted.bin 
