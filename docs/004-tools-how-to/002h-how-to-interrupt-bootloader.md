@@ -3,7 +3,9 @@
 **Generic note** on the U-Boot CLI and interrupting boot. 
 ## Interrupting the bootloader
 `https://github.com/u-boot/u-boot`
+
 `https://source.denx.de/u-boot/u-boot`
+
 `https://docs.u-boot.org/en/stable/build/index.html`
 
 `U-boot` is a universal boot loader that includes CLI for interacting with the system during boot process.

@@ -8,15 +8,18 @@
 
 ## Run `strings` to see unencrypted vs encrypted
 `strings -n 10 <filename>`
+
 once you see gibberish that's probably encrypted/compressed
 bootloader often not encrypted/compressed, because has small RAM
 
 ## Unpack/extract the firmware with binwalk
 ### Look at sections
 run `binwalk` with no options on the binary and it will show you the sections
-it may not extract U-Boot. For that, see [[#how to extract manually]] below.
+it may not extract U-Boot. 
+For that, see [[#how to extract manually]] below.
 ### Look at entropy (encryption/compression hints)
 `binwalk -E <binary>` 
+
 check entropy for hints to encrypted/compressed areas:
 - the more random it is, the closer the entropy is going to be to `1`
 - -> encrypted or compressed, because those encryption/compression algorithms will make the bits appear very random

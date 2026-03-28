@@ -62,25 +62,25 @@ Read it with `hexdump`: `hd busybox | head`
     - Locals accessed via `local_xx(sp)` offsets; Ghidra is showing the stack frame layout.
 # Set up Ghidra
 ## Start new project
-`file > new project > non-shared project > `
-give project a name eg `tp_link_wr841n`
-import file we want to decompile and reverse into our project
-`file > import file > selectSharedObjectFileYouWant`  (example from TP-Link router project: `squashfs-root/lib/libcmm.so`)
-next screen is for specs, `confirm` if correct
+- `file > new project > non-shared project > `
+- give project a name eg `tp_link_wr841n`
+- import file we want to decompile and reverse into our project
+- `file > import file > selectSharedObjectFileYouWant`  (example from TP-Link router project: `squashfs-root/lib/libcmm.so`)
+- next screen is for specs, `confirm` if correct
 ## Open/analyze 
-double click on imported shared object file and it'll open the code browser
-prompt: would you analyze it now? click `yes`
-next screen are analysis options:  just go with defaults, click `analyze`
+- double click on imported shared object file and it'll open the code browser
+- prompt: would you analyze it now? click `yes`
+- next screen are analysis options:  just go with defaults, click `analyze`
 ### Program Tree windows
-shows **sections** of program
-`PEstudio` for reverse engineering malware shows this data as well
+- shows **sections** of program
+- `PEstudio` for reverse engineering malware shows this data as well
 ### Symbol Tree window
-gives details on imports, exports, functions, labels, classes, namespaces
-expand functions and see list of all functions, in the TP Link Router project we could see the function names!
-note: Ghidra "sorts" the functions by starting letter in folders
+- gives details on imports, exports, functions, labels, classes, namespaces
+- expand functions and see list of all functions, in the TP Link Router project we could see the function names!
+- note: Ghidra "sorts" the functions by starting letter in folders
 ### Listing Window
-shows machine language of that binary
-and how Ghidra is able to map that machine language and its instruction sets into the actual assembly language 
+- shows machine language of that binary
+- and how Ghidra is able to map that machine language and its instruction sets into the actual assembly language 
 
 What are the various columns:
 - first column: magic number
@@ -115,7 +115,8 @@ see [[005-reverse-decrypt-function]]
 ### Reverse the encryption function
 - use `search` to find any mention of `decrypt` etc
 	- search>program text ... opens search box, enter `decrypt` and tick `functions, labels, comments`
-	- click `search all` as it  gives list of all of them
+	- click `search all` as it  gives list of all of them  
+	
 ![Screenshot](../images/Pasted%20image%2020250917110349.png)
 
 - look through these until I figure out it's `dm_decryptFile`
@@ -142,6 +143,7 @@ DES is old -> search online
 - and also in `memcpy()` line 9, there is also a length of `8` (here we copy data into that array)
 	- the `&` in line 9, is a pointer, (get the actual data that's stored at that memory location)
 		- double-click on this location to go to that section of data
+	
 ![Screenshot](../images/Pasted%20image%2020250917142647.png)
 
 and the data in here is 

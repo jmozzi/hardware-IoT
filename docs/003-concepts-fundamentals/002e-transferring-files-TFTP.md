@@ -1,11 +1,12 @@
 # Transferring files between VM and device (TFTP)
 **When**:
 I want to transfer either tools to my target (if I find a writable directory) or pull files off the target for further investigation.
-This assumes the target device has `tftp`. In embedded systems this is _usually_ provided via `busybox`, which often includes a `tftp` applet. But that’s not guaranteed.
+This assumes the target device has `tftp`. In embedded systems this is _usually_ provided via `busybox`, which often includes a `tftp` applet. But that’s not guaranteed.  
 Example scenario: I am performing live enumeration via the UART interface and I have found the `busybox` binary but it is very restricted. Luckily it has `tftp` and I can use this to upload a full-featured `busybox` binary onto the target.
+
 See [[002d-busybox]]
 ## Summary
-- Ensure the VM and target device have **network reachability (L3 connectivity)**. The simplest setup is placing them on the same subnet (e.g. `192.168.0.x`), which can be achieved via bridged networking.: [[002j-bridged-mode]].
+- Ensure the VM and target device have **network reachability (L3 connectivity)**. The simplest setup is placing them on the same subnet (e.g. `192.168.0.x`), which can be achieved via bridged networking: [[002j-bridged-mode]].
 - Check available binaries in `/bin` (e.g. `busybox`). If tools are missing, transfer them via `TFTP` from the VM to the device.
 - Exfiltrate interesting files (e.g. `/sbin/init`) to the VM via `TFTP` for analysis and reversing.
 - For network-based interaction (e.g. `nmap`, reverse shells, TFTP), the target device must have an active network interface and IP connectivity to the VM.

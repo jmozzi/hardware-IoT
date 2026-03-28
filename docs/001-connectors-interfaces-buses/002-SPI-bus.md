@@ -27,6 +27,6 @@
 	- so the wire from `DO` could eg split off and go to two different peripherals, but we only want one to listen in, not both
 	>  `CS` pin tells individual devices who has to listen to what
 
-	- so, might need a few different `CS` pins on the microprocessor, but can use the same `DO` pin for various peripherals
-- ![Screenshot](../images/Pasted%20image%2020250922112144.png)
+	- so, might need a few different `CS` pins on the microprocessor, but can use the same `DO` pin for various peripherals  
+	![Screenshot](../images/Pasted%20image%2020250922112144.png)
 - picture from THM AOC24

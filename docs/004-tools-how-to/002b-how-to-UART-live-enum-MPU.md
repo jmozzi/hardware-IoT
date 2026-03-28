@@ -13,7 +13,6 @@ For a concrete example see [[003-UART-shell-live-enum]]
   - Initialisation scripts and other early config files.
   - Can I interrupt the bootloader (e.g. U‑Boot menu)?
 
-See also: `notes-methodology/009-enumeration/010-uboot-console`.
 
 ### 2. Root filesystem & configuration
 
@@ -25,14 +24,14 @@ See also: `notes-methodology/009-enumeration/010-uboot-console`.
   - Can I read them?
   - If encrypted, can I later hunt down/reverse the encrypt library/key?
 
-More detail: `notes-methodology/009-enumeration/015-enumerate-root-filesystem`.
+More detail: [[003b-how-to-enumerate-root-filesystem]].
 
 ### 3. Available binaries and tooling
 
 - What binaries do I have available (`busybox`, `ps`, `netstat`, `tftp`, `nc`, etc.)?
 - If insufficient:
   - Stage full `busybox` and other tools from the analysis VM.
-  - Use bridging/TFTP as in `notes-methodology/009-enumeration/004-transferring-files-TFTP`.
+  - Use bridging/TFTP as in [[002e-transferring-files-TFTP]].
 
 ### 4. Processes, network and logging
 
@@ -40,5 +39,5 @@ More detail: `notes-methodology/009-enumeration/015-enumerate-root-filesystem`.
 - Use additional console logging to see what functionality translates to what functions (helps reversing and finding injection points).
 - Always:
   - Note down all findings and gathered info.
-  - Cross‑reference with your target‑specific enum, e.g. `TP-Link-router/003-UART-shell-live-enum`.
+  - Cross‑reference with your target‑specific enum, e.g. [[003-UART-shell-live-enum]].
 

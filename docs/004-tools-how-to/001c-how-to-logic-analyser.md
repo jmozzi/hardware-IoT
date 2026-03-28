@@ -7,6 +7,7 @@
 **Logic analyser (Saleae / LA probes)**: 
 - captures & decodes digital buses (SPI/I²C/UART/JTAG/SWD) for protocol analysis and timing
 - connects to communication pins on a circuit or PCB and captures *raw digital signals* and decodes them (if we identify correct protocol in use, and parameters)
+
 ![Screenshot](../images/Pasted%20image%2020250920195609.png)
 # Why use logic analyser on UART?
 *Goal*:  

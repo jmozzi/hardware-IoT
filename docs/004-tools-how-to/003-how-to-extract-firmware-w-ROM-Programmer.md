@@ -25,9 +25,9 @@ NOTE: Check voltage, why?
 ![Screenshot](../images/Pasted%20image%2020250913101654.png)
 - plug in flash programmer into USB, ensure USB passthrough to VM [[001d-USB-passthrough]]
 - do NOT power on router (it'll get power if needed via `VCC`)
-**NOTE:** I find those clips pretty tricky to get onto the ROM properly
-tried with test clips, but mine were too big (not the grabber part, but the casing, so couldn't grab adjacent legs of ROM, need to buy different ones)
+**NOTE:** I find those clips pretty tricky to get onto the ROM properly. I tried with test clips, but mine were too big (not the grabber part, but the casing, so couldn't grab adjacent legs of ROM, need to buy different ones).  
 Eventually I found these ones: 
+
 ==--screenshot-- and include whether they worked better?==
 ## Extract with `FlashROM` software
 The open-source software to interface with this flash programmer is: `FlashROM`
@@ -38,6 +38,7 @@ The open-source software to interface with this flash programmer is: `FlashROM`
 	- flashrom can usually identify these without us needing to specify
 - `-r` to read flash and save to file (and I provide the desired output filename)
 ![Screenshot](../images/Pasted%20image%2020250913102340.png)
+
 *Command*: 
 ```zsh
 flashrom -p ch341a_spi -r tp_link_wr841n_extracted.bin 
