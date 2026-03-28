@@ -7,6 +7,7 @@ I have completed the TCM hardware hacking course by Andrew Bellini (https://acad
 I then found a Vtech baby monitor and applied what I learnt. I also created reusable methodology notes and documented background info such as electrical engineering basics, tools, and how-tos.
 
 The structure below comprises of a `docs/` section with how-tos and deep-dive topics that I can add to the more I learn. Followed by project folders where I apply what I learn while referencing back to the `docs/` sections.
+My study notes on `digital electronics` are in the repo of the same name.
 
 Disclaimer: *Personal learning repo — not vendor research or coordinated disclosure for these devices unless explicitly stated in a given note.*
 ## Design goals

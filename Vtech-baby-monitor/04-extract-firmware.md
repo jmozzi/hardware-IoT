@@ -37,5 +37,6 @@ connect ROM programmer and connect GND and 3.3-VCC
 - how to do? 
 	- heat with solder iron, lift with tweezers while hot (use flux)
 
-**Next steps:**
+## Next steps:
 - gotta buy a very tiny, fine soldering tip ;) and better tweezers...
+- try and lift the `VCC` leg of the Flash chip off the board
