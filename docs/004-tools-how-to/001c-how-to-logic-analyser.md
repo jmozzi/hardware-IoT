@@ -135,7 +135,7 @@ This is how you can **compute or check parity** using simple bitwise logic.
 #### Least significant bit sent first
 - in our case the transmission sends the LSB first and the MSB last
 
-![Screenshot](../images/20250822092255.png)
+![Screenshot](../../TP-Link-router/images/20250822092255.png)
 
 Note: the first line has `LSB` first (yellow), that's how UART sends (LSB first) `00110110`
 but the 'green' line if you were to show that not in ASCII but in binary instead, that is displayed as MSB first `01101100`

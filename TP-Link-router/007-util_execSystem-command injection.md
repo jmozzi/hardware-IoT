@@ -23,14 +23,14 @@ I already saw individual character escaping in live enum ([[003-UART-shell-live-
 - Find the function by using the search feature and search for `util_exec`.
 ### Look for printable strings (`printf`)
 
-![Screenshot](images/20250930093011.png)  
+![Screenshot](../docs/images/20250930093011.png)  
 Line 24: confirms we are in the right spot and gives us 2 variables
 - function name being printed is: `util_execSystem`
 - formatted variable `%s` which is passed the `param_1`
 - and then `cmd is` and then another formatted variable which is `__s`
 This matches the logs and the format we see there:
 - function name (`util_execSystem`), variable ( eg `oal_wlan_ra_setSec`), then `cmd is` and then we pass in the string that is going to be run  
-![Screenshot](images/20250930093357.png)  
+![Screenshot](../docs/images/20250930093357.png)  
 
 Rename the variables:
 - `param_1`: rename to `cmd_id` 
