@@ -18,7 +18,7 @@
 	- `C`: ROM - `cFeon QH32B-104HIP`
 - and a UART debug interface (D)  
 
-![Screenshot](images/Pasted%20image%2020250902095520.png)
+![Screenshot](images/20250902095520.png)
 
 
 

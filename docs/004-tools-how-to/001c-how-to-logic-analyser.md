@@ -8,7 +8,7 @@
 - captures & decodes digital buses (SPI/I²C/UART/JTAG/SWD) for protocol analysis and timing
 - connects to communication pins on a circuit or PCB and captures *raw digital signals* and decodes them (if we identify correct protocol in use, and parameters)
 
-![Screenshot](../images/Pasted%20image%2020250920195609.png)
+![Screenshot](../images/20250920195609.png)
 # Why use logic analyser on UART?
 *Goal*:  
 - use logic analyser to **confirm transmission of boot up and other logs** during boot up
@@ -135,7 +135,7 @@ This is how you can **compute or check parity** using simple bitwise logic.
 #### Least significant bit sent first
 - in our case the transmission sends the LSB first and the MSB last
 
-![Screenshot](../images/Pasted%20image%2020250822092255.png)
+![Screenshot](../images/20250822092255.png)
 
 Note: the first line has `LSB` first (yellow), that's how UART sends (LSB first) `00110110`
 but the 'green' line if you were to show that not in ASCII but in binary instead, that is displayed as MSB first `01101100`
@@ -159,5 +159,5 @@ mhhh, but how do I get from that to knowing which pin does what?? particularly i
 #reserach
 
 
-![Screenshot](../images/Pasted%20image%2020250913095433.png)
+![Screenshot](../images/20250913095433.png)
 

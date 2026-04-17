@@ -9,7 +9,7 @@ CPU (A) & Flash (B) on parent unit:
 ![Screenshot](images/parent_unit_chips1.png)
 
 UART connectors (`Tx`, `GND`, `Rx`) on parent unit:  
-![Screenshot](images/Pasted%20image%2020260320100716.png)
+![Screenshot](images/20260320100716.png)
 ## Baby Unit:
 Full view:  
 ![Screenshot](images/baby_unit.png)

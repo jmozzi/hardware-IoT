@@ -11,7 +11,7 @@ Next steps:
 https://www.alldatasheet.net/datasheet-pdf/pdf/313032/EON/H25S80.html
 VSS = GND
 this chip is 3.3V only
-![Screenshot](images/Pasted%20image%2020260317122438.png)
+![Screenshot](images/20260317122438.png)
 ## ST7789 LCD controller
 Sitronix
 datasheet possibly this one

@@ -2,7 +2,7 @@
 # On board testing
 There is a UART connection (4 pins `VCC`, `GND`, `Rx`, `Tx`) on the board, marked `D - UART` on the below screenshot:  
 
-![Screenshot](images/Pasted%20image%2020250902095520.png)
+![Screenshot](images/20250902095520.png)
 
 - checked operating voltage: `9V` confirmed
 - continuity checks: 

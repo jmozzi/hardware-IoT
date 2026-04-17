@@ -20,11 +20,11 @@ once done launch it with `ghidra`
 as an example, lets look at binary `busybox` 
 
 Run `file` on it:
-![Screenshot](../images/Pasted%20image%2020250916182854.png)
+![Screenshot](../images/20250916182854.png)
 - `ELF` is binary format for Linux
 
 Read it with `hexdump`: `hd busybox | head`
-![Screenshot](../images/Pasted%20image%2020250916183027.png)
+![Screenshot](../images/20250916183027.png)
 - left row: address of locations
 - middle: content (starts with magic byte), hex characters
 	- are the instructions that tells computer what to do when it runs this binary
@@ -98,14 +98,14 @@ see [[005-reverse-decrypt-function]]
 ### Example function: `ftext()` 
 
 - starts with setting up variables that are being used locally inside that function
-![Screenshot](../images/Pasted%20image%2020250917105055.png)
+![Screenshot](../images/20250917105055.png)
 
 - further down I see the address location column, hex (machine data) and assembly code
 - and on the fourth column I see the variables or things that are being passed into those functions
-![Screenshot](../images/Pasted%20image%2020250917105156.png)
+![Screenshot](../images/20250917105156.png)
 
 - go back to start and click in this function () for Ghidra to decompile the assembly language into pseudo C code:
-![Screenshot](../images/Pasted%20image%2020250917105518.png)
+![Screenshot](../images/20250917105518.png)
 
 - now relate the assembly on the left to the C code on the right:
 	- in above screenshot, the decompiled version has figured out what some of those variables are (bool, int, etc)
@@ -117,11 +117,11 @@ see [[005-reverse-decrypt-function]]
 	- search>program text ... opens search box, enter `decrypt` and tick `functions, labels, comments`
 	- click `search all` as it  gives list of all of them  
 	
-![Screenshot](../images/Pasted%20image%2020250917110349.png)
+![Screenshot](../images/20250917110349.png)
 
 - look through these until I figure out it's `dm_decryptFile`
 - double click and it'll take to me back to the listing's' respective spot
-![Screenshot](../images/Pasted%20image%2020250917110647.png)
+![Screenshot](../images/20250917110647.png)
 
 ### Achieve goal: understand encryption and get key
 #### check print functions and/or error messages: confirms DES encryption
@@ -144,7 +144,7 @@ DES is old -> search online
 	- the `&` in line 9, is a pointer, (get the actual data that's stored at that memory location)
 		- double-click on this location to go to that section of data
 	
-![Screenshot](../images/Pasted%20image%2020250917142647.png)
+![Screenshot](../images/20250917142647.png)
 
 and the data in here is 
 - `47 8d a5 0f f9 e3 d2 cb`

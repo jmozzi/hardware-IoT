@@ -49,7 +49,7 @@ Tools:
 
 # Details
 ## just parent unit on
-![Screenshot](images/Pasted%20image%2020260316131232.png)
+![Screenshot](images/20260316131232.png)
 
 ### boot / board initialisation
 ```
@@ -171,7 +171,7 @@ That is **very useful for SDR analysis**.
 #### RF shutdown
 because I forgot to plug in the baby unit, the firmware shut down the radio and I got no results when trying to press `y`.
 
-![Screenshot](images/Pasted%20image%2020260316154740.png)
+![Screenshot](images/20260316154740.png)
 
 `preamble error` might mean:
 The device uses a **packet-based digital RF protocol**.
@@ -197,8 +197,8 @@ Alternating bits are used because they are easy for the receiver to lock onto.
 
 ## with both units on:
 - note the gibberish first line; maybe different baud rate needed to see this... or did I miss it? 
-![Screenshot](images/Pasted%20image%2020260316160414.png)
-![Screenshot](images/Pasted%20image%2020260316160454.png)
+![Screenshot](images/20260316160414.png)
+![Screenshot](images/20260316160454.png)
 ### Clock tuning stage
 
 ```
@@ -284,7 +284,7 @@ baby unit not plugged in
 attach cables to uart pads
 turn on parent unit
 spam with `dddd`
-![Screenshot](images/Pasted%20image%2020260317094431.png)
+![Screenshot](images/20260317094431.png)
 
 - means the firmware is **continuously measuring audio level from the baby unit** and printing the result.
 - Inside the parent unit firmware there is almost certainly code like:

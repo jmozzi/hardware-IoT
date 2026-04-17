@@ -16,7 +16,7 @@
 > - If in doubt, use a level shifter or series resistor (e.g., 10–100 Ω) on TX/RX. see #link 
 > - Don’t drive a pin that’s hard-shorted or actively driven low.
 
-![Screenshot](../images/Pasted%20image%2020250920213325.png)
+![Screenshot](../images/20250920213325.png)
 ## Typical uses
 - see live transmissions
 - interact with console, read console output
@@ -91,7 +91,7 @@ These are terminal emulators used to run a shell on your own machine or connect 
 - use female to female jumper cables to make the connection, colours don't matter
 - connect the adapter to your computer
 > make sure you test the correct connections before you connect it to your computer; make sure you check voltage on whatever we're testing, cause if you connect your computer to a higher voltage, you can damage the internals of your computer
-![Screenshot](../images/Pasted%20image%2020250920212640.png)
+![Screenshot](../images/20250920212640.png)
 ## On computer
 - Ensure USB passthrough to VM if needed: `notes-methodology/001-concepts-fundamentals/003-USB-passthrough`.
 - find device name:
