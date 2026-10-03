@@ -1,23 +1,26 @@
-# What is UART - universal asynchronous receiver transmitter
+# UART - universal asynchronous receiver transmitter
+## What is UART?
 >UART =  asynchronous serial interface - point to point, not a shared bus, no clock signal
-- used for debugging and programming during dev (connection between device's microcontroller and dev's debugger)
-- often used for firmware updates or 
-- to interact with device through a serial console 
-- UART is commonly used for low-level communication between microcontrollers, sensors, or peripherals within IoT devices. For example, a sensor may communicate with a microcontroller over UART to transmit data.
-- In wireless IoT devices, UART might be used to interface with modules like Wi-Fi, Bluetooth, or LoRa transceivers.
-
 - UART is not a protocol, but a `hardware interface` that defines the method of serial communication (how bits are transmitted on wire):
 	- defines bit-level transmission format: `start bit`, `data bits`, optional `parity`, `stop bit`
-	- defines standardised way of sending/receiving serial data asynchronously
-	- to decode we need parameters like `baud rate`, `parity`, `bit order` etc
-- UART headers are usually 4- or 5-pins for serial communication
+	- defines standardised way of sending/receiving serial data asynchronously (no clock)
+## How does it work?
 - `asynchronous` means **no shared clock signal for synchronising**
-	- but we have to agree on a baud rate or speed that we transmit at
-
+- no clock - how does it synch?
+	- needs to agree on parameters like `baud rate` and `speed` we transmit at
+	- there are also parameters like `parity`, `bit order` to check for transmission errors
+## What is it used for?
+- Development: used for debugging and programming during dev (connection between device's microcontroller and dev's debugger), hence UART is often called a `debug interface`
+- Firmware: often used for firmware updates or 
+- Comms: to interact with device through a serial console 
+- IoT devices: used for low-level communication between microcontrollers, sensors, or peripherals within IoT devices. For example, a sensor may communicate with a microcontroller over UART to transmit data.
+- In wireless IoT devices: UART might be used to interface with modules like Wi-Fi, Bluetooth, or LoRa transceivers.
+## How does it physically look like?
+- UART `headers` are usually 4- or 5-`pins` for serial communication that extend from the PCB (Printed Circuit Board). Sometimes it's just a `pad` or `through-hole`.  
 UART pins:
 - `Tx` = Transmit out (those voltage pulses translate into 1s and 0s)
 - `Rx` = Receive (measures and looks for changes in voltage levels)
-- `Gnd` = Ground (needed for serial comms to work, so that both devices can accurately measure those voltage changes, generally the high Volt is going to be `3.3V` or `5V`)
+- `Gnd` = Ground (needed for serial comms to work, so that both devices know what "zero" looks like and can accurately measure those voltage changes, generally the high Volt is going to be `3.3V` or `5V`)
 - `Vcc` = for supplying power, generally not used for hardware hacking, but if we needed to supply power we could hook up Vcc to the other Vcc pin (suppose that other device doesn't have its own power supply, eg a sensor)
 > note: some devices are designed so that they can only receive data, so the transmit pin will not do anything and vice versa
 
